@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "dictionary_version": 67,
-  "build_id": "2026-12-07T16-09-02Z",
+  "dictionary_version": 68,
+  "build_id": "2026-12-28T13-38-57Z",
   "sources": [
     {
       "name": "av-ru",
       "url": "https://sources.avar.me/data/av-ru.jsonl",
-      "sha256": "bc3e7b3cb4c355e2b574cd2983ebcb74430cbbc85dfb5f62eafcaf1b0f5d25b8"
+      "sha256": "96a53864dad5c7e4c232f6156b92dfcbc59deb0c21b8edff5ec9b3eb10f2aee1"
     },
     {
       "name": "ru-av",
@@ -17,7 +17,7 @@
   "dictionaries": {
     "av-ru": {
       "entry_count": 22871,
-      "index_terms": 86937
+      "index_terms": 86940
     },
     "ru-av": {
       "entry_count": 38938,
@@ -25,10 +25,10 @@
     }
   },
   "entry_count_total": 61809,
-  "package_url": "https://ios.avar.me/releases/dictionary-v67.zip",
-  "package_sha256": "8c771e4c75631301f91e049d454af1c266a41214201bc5f4c337b0974a4f6458",
-  "package_size_bytes": 21065799,
-  "created_at": "2026-12-07T16:09:02Z",
+  "package_url": "https://ios.avar.me/releases/dictionary-v68.zip",
+  "package_sha256": "412cf7b48353574fd64929913cd6715aede5f15bda210cf87b9f58de2b587521",
+  "package_size_bytes": 21066035,
+  "created_at": "2026-12-28T13:38:57Z",
   "min_app_version": "1.0.0",
   "notes": "",
   "links": [
